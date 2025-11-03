@@ -1,0 +1,18 @@
+.back-btn {
+   position:relative; 
+  top: 00px;          /* distance from top */
+  right: 700px;        /* distance from right */
+  padding: 6px 12px;
+  margin: 20px;
+  font-size: 16px;
+  background-color: #1d2671;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #3a3f9f;
+}

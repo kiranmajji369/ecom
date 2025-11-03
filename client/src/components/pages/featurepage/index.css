@@ -1,0 +1,86 @@
+.features-page-wrapper {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* HERO SECTION */
+.features-hero-section {
+  background: url("https://media.istockphoto.com/id/2184174407/photo/shopping-cart-sign-and-crowd-people-background-promotion-for-digital-sales-and-online.webp?a=1&b=1&s=612x612&w=0&k=20&c=WH1gJ07SadlP5rogNbzNcAe0OuyhuFf1bOeCv5f3AMM=")
+    center/cover no-repeat;
+  height: 55vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.features-hero-overlay {
+  /* background-color: rgba(0, 0, 0, 0.6); */
+  padding: 50px 60px;
+  border-radius: 12px;
+  color: #fff;
+  text-align: center;
+}
+
+.features-hero-title {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.features-hero-description {
+  font-size: 1.2rem;
+}
+
+/* FEATURES GRID */
+.features-grid-section {
+  background-color: #f9f9f9;
+  padding: 80px 10%;
+}
+
+.features-grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+.features-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.features-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.features-card-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.features-card-title {
+  color: #5900ff;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.features-card-description {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+.features-footer-section {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+.features-footer-text {
+  font-size: 0.9rem;
+}

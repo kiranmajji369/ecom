@@ -1,0 +1,129 @@
+.contact-page-wrapper {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+
+/* HERO SECTION */
+.contact-hero-section {
+  background: url("https://media.istockphoto.com/id/2207271217/photo/optimization-of-procurement-or-purchasing-product-order-for-online-shopping-and-service.webp?a=1&b=1&s=612x612&w=0&k=20&c=P_y-L-YouyqzohO1ni94GlzDouI_VO11JVfX4zMW42c=")
+    center/cover no-repeat;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-hero-overlay {
+  /* background-color: rgba(0, 0, 0, 0.6); */
+  padding: 40px 60px;
+  border-radius: 12px;
+  color: #8103f7;
+  text-align: center;
+}
+
+.contact-hero-title {
+  font-size: 2.8rem;
+  margin-bottom: 10px;
+}
+
+.contact-hero-description {
+  font-size: 1.2rem;
+}
+
+/* CONTACT INFO */
+.contact-info-section {
+  padding: 60px 10%;
+  text-align: center;
+  background-color: #fff;
+}
+
+.contact-info-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.contact-info-card {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info-title {
+  color: #6200ff;
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.contact-info-text {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* CONTACT FORM */
+.contact-form-section {
+  background-color: #fafafa;
+  padding: 70px 10%;
+}
+
+.contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-form-heading {
+  color: #8c00ff;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form-input,
+.contact-form-textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.contact-form-button {
+  background-color: #8c00ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form-button:hover {
+  background-color: #e65c00;
+}
+
+/* MAP SECTION */
+.contact-map-frame {
+  border: none;
+  display: block;
+}
+
+/* FOOTER */
+.contact-footer-section {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+}
+
+.contact-footer-text {
+  font-size: 0.9rem;
+}

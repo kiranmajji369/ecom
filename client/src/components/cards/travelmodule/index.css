@@ -1,0 +1,130 @@
+.ed-main-container {
+  padding: 20px;
+  background: #fff8f0;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.ed-title {
+  text-align: center;
+  color: #ff6600;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.ed-section {
+  margin: 30px 0;
+}
+
+.ed-subtitle {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.ed-movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.ed-movie-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.ed-movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.ed-movie-img {
+  width: 100%;
+  height: 220px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.ed-book-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.ed-book-btn:hover {
+  background: #e55500;
+}
+
+/* Modal Styles */
+.ed-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ed-modal-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  animation: pop 0.3s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.ed-modal-title {
+  color: #ff6600;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.ed-select,
+.ed-input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.ed-submit-btn,
+.ed-close-btn {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.ed-list-item {
+  display: flex;
+  justify-content: space-between;
+  background: #fff6ee;
+  margin: 6px 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
